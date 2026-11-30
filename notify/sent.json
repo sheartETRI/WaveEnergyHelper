@@ -71,11 +71,6 @@
    "sent_at": "2026-11-29T10:55:43Z",
    "delivered": true
   },
-  "BNBUSDT|1h|stoch_db|2026-10-31T00:00:00Z": {
-   "event_ts": "2026-10-31T00:00:00Z",
-   "sent_at": "2026-10-31T05:19:54Z",
-   "delivered": true
-  },
   "BNBUSDT|1h|stoch_db|2026-11-01T12:00:00Z": {
    "event_ts": "2026-11-01T12:00:00Z",
    "sent_at": "2026-11-01T14:57:15Z",
@@ -411,6 +406,11 @@
    "sent_at": null,
    "delivered": false
   },
+  "BNBUSDT|4h|structure_ll|2026-11-29T08:00:00Z": {
+   "event_ts": "2026-11-29T08:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
   "BTCUSDT|1d|stoch_db|2026-11-22T00:00:00Z": {
    "event_ts": "2026-11-22T00:00:00Z",
    "sent_at": "2026-11-23T03:14:22Z",
@@ -454,11 +454,6 @@
   "BTCUSDT|1h|ma60_turn|2026-11-18T05:00:00Z": {
    "event_ts": "2026-11-18T05:00:00Z",
    "sent_at": "2026-11-18T10:00:28Z",
-   "delivered": true
-  },
-  "BTCUSDT|1h|stoch_db|2026-10-31T01:00:00Z": {
-   "event_ts": "2026-10-31T01:00:00Z",
-   "sent_at": "2026-10-31T05:19:54Z",
    "delivered": true
   },
   "BTCUSDT|1h|stoch_db|2026-11-03T07:00:00Z": {
@@ -803,6 +798,11 @@
   },
   "BTCUSDT|4h|structure_ll|2026-11-27T12:00:00Z": {
    "event_ts": "2026-11-27T12:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
+  "BTCUSDT|4h|structure_ll|2026-11-29T08:00:00Z": {
+   "event_ts": "2026-11-29T08:00:00Z",
    "sent_at": null,
    "delivered": false
   },
@@ -1198,6 +1198,11 @@
   },
   "ETHUSDT|4h|structure_ll|2026-11-27T12:00:00Z": {
    "event_ts": "2026-11-27T12:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
+  "ETHUSDT|4h|structure_ll|2026-11-29T08:00:00Z": {
+   "event_ts": "2026-11-29T08:00:00Z",
    "sent_at": null,
    "delivered": false
   }
@@ -4969,6 +4974,19 @@
     "pattern_low": 1634.62,
     "already_up": false,
     "recorded_at": "2026-11-29T19:07:27Z"
+   },
+   {
+    "symbol": "BTCUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-11-28T23:00:00Z",
+    "divergence": false,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "pattern_low": 58934.56,
+    "already_up": false,
+    "recorded_at": "2026-11-30T01:16:30Z"
    }
   ]
  }
