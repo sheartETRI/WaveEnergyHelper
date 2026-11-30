@@ -41,6 +41,11 @@
    "sent_at": "2026-11-28T13:41:13Z",
    "delivered": true
   },
+  "BNBUSDT|1h|ma60_down|2026-11-30T11:00:00Z": {
+   "event_ts": "2026-11-30T11:00:00Z",
+   "sent_at": "2026-11-30T23:17:44Z",
+   "delivered": true
+  },
   "BNBUSDT|1h|ma60_turn|2026-11-01T19:00:00Z": {
    "event_ts": "2026-11-01T19:00:00Z",
    "sent_at": "2026-11-01T22:59:22Z",
@@ -150,11 +155,6 @@
    "event_ts": "2026-11-29T17:00:00Z",
    "sent_at": "2026-11-29T19:07:27Z",
    "delivered": true
-  },
-  "BNBUSDT|1h|structure_ll|2026-10-31T21:00:00Z": {
-   "event_ts": "2026-10-31T21:00:00Z",
-   "sent_at": null,
-   "delivered": false
   },
   "BNBUSDT|1h|structure_ll|2026-11-02T19:00:00Z": {
    "event_ts": "2026-11-02T19:00:00Z",
@@ -325,6 +325,11 @@
    "event_ts": "2026-11-28T21:00:00Z",
    "sent_at": null,
    "delivered": false
+  },
+  "BNBUSDT|4h|ma60_turn|2026-11-30T12:00:00Z": {
+   "event_ts": "2026-11-30T12:00:00Z",
+   "sent_at": "2026-11-30T23:17:44Z",
+   "delivered": true
   },
   "BNBUSDT|4h|stoch_db|2026-11-04T20:00:00Z": {
    "event_ts": "2026-11-04T20:00:00Z",
@@ -854,6 +859,11 @@
   "ETHUSDT|1h|ma60_down|2026-11-27T14:00:00Z": {
    "event_ts": "2026-11-27T14:00:00Z",
    "sent_at": "2026-11-27T23:21:31Z",
+   "delivered": true
+  },
+  "ETHUSDT|1h|ma60_down|2026-11-30T11:00:00Z": {
+   "event_ts": "2026-11-30T11:00:00Z",
+   "sent_at": "2026-11-30T23:17:44Z",
    "delivered": true
   },
   "ETHUSDT|1h|ma60_turn|2026-11-04T04:00:00Z": {
@@ -5067,6 +5077,47 @@
     "pattern_low": 1603.23,
     "already_up": false,
     "recorded_at": "2026-11-30T09:55:50Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-11-30T09:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 2,
+    "turn_ts": "2026-11-30T11:00:00Z",
+    "turn_price": 552.22,
+    "direction": "down",
+    "pattern_high": 561.25,
+    "already_down": true,
+    "recorded_at": "2026-11-30T23:17:44Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "4h",
+    "confirm_ts": "2026-11-27T20:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 16,
+    "turn_ts": "2026-11-30T12:00:00Z",
+    "turn_price": 550.84,
+    "pattern_low": 519.11,
+    "already_up": false,
+    "recorded_at": "2026-11-30T23:17:44Z"
+   },
+   {
+    "symbol": "ETHUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-11-30T09:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 2,
+    "turn_ts": "2026-11-30T11:00:00Z",
+    "turn_price": 1656.19,
+    "direction": "down",
+    "pattern_high": 1691.27,
+    "already_down": false,
+    "recorded_at": "2026-11-30T23:17:44Z"
    }
   ]
  }
