@@ -1191,6 +1191,11 @@
    "sent_at": "2026-12-02T10:40:56Z",
    "delivered": true
   },
+  "ETHUSDT|4h|stoch_db|2026-12-07T04:00:00Z": {
+   "event_ts": "2026-12-07T04:00:00Z",
+   "sent_at": "2026-12-07T09:54:06Z",
+   "delivered": true
+  },
   "ETHUSDT|4h|structure_ll|2026-11-08T20:00:00Z": {
    "event_ts": "2026-11-08T20:00:00Z",
    "sent_at": null,
@@ -5513,6 +5518,34 @@
     "pattern_low": 1603.23,
     "already_up": false,
     "recorded_at": "2026-12-07T01:15:47Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "4h",
+    "confirm_ts": "2026-12-03T20:00:00Z",
+    "divergence": false,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 574.35,
+    "already_down": true,
+    "recorded_at": "2026-12-07T09:54:06Z"
+   },
+   {
+    "symbol": "BTCUSDT",
+    "tf": "4h",
+    "confirm_ts": "2026-12-03T20:00:00Z",
+    "divergence": false,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 61500.0,
+    "already_down": true,
+    "recorded_at": "2026-12-07T09:54:06Z"
    }
   ]
  }
