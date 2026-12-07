@@ -136,11 +136,6 @@
    "sent_at": "2026-12-06T02:41:43Z",
    "delivered": true
   },
-  "BNBUSDT|1h|structure_ll|2026-11-07T15:00:00Z": {
-   "event_ts": "2026-11-07T15:00:00Z",
-   "sent_at": null,
-   "delivered": false
-  },
   "BNBUSDT|1h|structure_ll|2026-11-08T17:00:00Z": {
    "event_ts": "2026-11-08T17:00:00Z",
    "sent_at": null,
@@ -313,6 +308,11 @@
   },
   "BNBUSDT|1h|structure_ll|2026-12-04T23:00:00Z": {
    "event_ts": "2026-12-04T23:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
+  "BNBUSDT|1h|structure_ll|2026-12-07T14:00:00Z": {
+   "event_ts": "2026-12-07T14:00:00Z",
    "sent_at": null,
    "delivered": false
   },
@@ -585,16 +585,6 @@
    "event_ts": "2026-12-05T18:00:00Z",
    "sent_at": "2026-12-05T21:35:37Z",
    "delivered": true
-  },
-  "BTCUSDT|1h|structure_ll|2026-11-07T15:00:00Z": {
-   "event_ts": "2026-11-07T15:00:00Z",
-   "sent_at": null,
-   "delivered": false
-  },
-  "BTCUSDT|1h|structure_ll|2026-11-07T21:00:00Z": {
-   "event_ts": "2026-11-07T21:00:00Z",
-   "sent_at": null,
-   "delivered": false
   },
   "BTCUSDT|1h|structure_ll|2026-11-08T17:00:00Z": {
    "event_ts": "2026-11-08T17:00:00Z",
@@ -1000,11 +990,6 @@
    "event_ts": "2026-12-05T22:00:00Z",
    "sent_at": "2026-12-06T02:41:43Z",
    "delivered": true
-  },
-  "ETHUSDT|1h|structure_ll|2026-11-07T21:00:00Z": {
-   "event_ts": "2026-11-07T21:00:00Z",
-   "sent_at": null,
-   "delivered": false
   },
   "ETHUSDT|1h|structure_ll|2026-11-08T21:00:00Z": {
    "event_ts": "2026-11-08T21:00:00Z",
@@ -5546,6 +5531,48 @@
     "pattern_high": 61500.0,
     "already_down": true,
     "recorded_at": "2026-12-07T09:54:06Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-06T22:00:00Z",
+    "divergence": false,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 462.55,
+    "already_down": true,
+    "recorded_at": "2026-12-07T23:44:44Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-07T02:00:00Z",
+    "divergence": false,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 465.31,
+    "already_down": true,
+    "recorded_at": "2026-12-07T23:44:44Z"
+   },
+   {
+    "symbol": "BTCUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-06T22:00:00Z",
+    "divergence": false,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 47014.53,
+    "already_down": true,
+    "recorded_at": "2026-12-07T23:44:44Z"
    }
   ]
  }
