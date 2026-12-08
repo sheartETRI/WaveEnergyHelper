@@ -11,6 +11,11 @@
    "sent_at": null,
    "delivered": false
   },
+  "BNBUSDT|1d|structure_ll|2026-12-04T00:00:00Z": {
+   "event_ts": "2026-12-04T00:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
   "BNBUSDT|1h|ma60_down|2026-11-08T21:00:00Z": {
    "event_ts": "2026-11-08T21:00:00Z",
    "sent_at": "2026-11-08T23:57:28Z",
@@ -316,6 +321,11 @@
    "sent_at": null,
    "delivered": false
   },
+  "BNBUSDT|1h|structure_ll|2026-12-08T01:00:00Z": {
+   "event_ts": "2026-12-08T01:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
   "BNBUSDT|4h|ma60_turn|2026-11-30T12:00:00Z": {
    "event_ts": "2026-11-30T12:00:00Z",
    "sent_at": "2026-11-30T23:17:44Z",
@@ -324,11 +334,6 @@
   "BNBUSDT|4h|ma60_turn|2026-12-03T00:00:00Z": {
    "event_ts": "2026-12-03T00:00:00Z",
    "sent_at": "2026-12-03T12:57:00Z",
-   "delivered": true
-  },
-  "BNBUSDT|4h|stoch_db|2026-11-08T04:00:00Z": {
-   "event_ts": "2026-11-08T04:00:00Z",
-   "sent_at": "2026-11-08T16:15:06Z",
    "delivered": true
   },
   "BNBUSDT|4h|stoch_db|2026-11-09T00:00:00Z": {
@@ -1153,6 +1158,11 @@
   },
   "ETHUSDT|1h|structure_ll|2026-12-05T13:00:00Z": {
    "event_ts": "2026-12-05T13:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
+  "ETHUSDT|1h|structure_ll|2026-12-08T03:00:00Z": {
+   "event_ts": "2026-12-08T03:00:00Z",
    "sent_at": null,
    "delivered": false
   },
@@ -5573,6 +5583,20 @@
     "pattern_high": 47014.53,
     "already_down": true,
     "recorded_at": "2026-12-07T23:44:44Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-07T10:00:00Z",
+    "divergence": true,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 468.77,
+    "already_down": false,
+    "recorded_at": "2026-12-08T08:38:40Z"
    }
   ]
  }
