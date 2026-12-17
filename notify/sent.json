@@ -16,11 +16,6 @@
    "sent_at": null,
    "delivered": false
   },
-  "BNBUSDT|1h|ma60_down|2026-11-17T20:00:00Z": {
-   "event_ts": "2026-11-17T20:00:00Z",
-   "sent_at": "2026-11-18T01:53:12Z",
-   "delivered": true
-  },
   "BNBUSDT|1h|ma60_down|2026-11-24T09:00:00Z": {
    "event_ts": "2026-11-24T09:00:00Z",
    "sent_at": "2026-11-24T10:27:58Z",
@@ -964,11 +959,6 @@
   "ETHUSDT|1h|ma60_turn|2026-12-17T10:00:00Z": {
    "event_ts": "2026-12-17T10:00:00Z",
    "sent_at": "2026-12-17T12:49:39Z",
-   "delivered": true
-  },
-  "ETHUSDT|1h|stoch_db|2026-11-17T20:00:00Z": {
-   "event_ts": "2026-11-17T20:00:00Z",
-   "sent_at": "2026-11-18T01:53:12Z",
    "delivered": true
   },
   "ETHUSDT|1h|stoch_db|2026-11-17T23:00:00Z": {
