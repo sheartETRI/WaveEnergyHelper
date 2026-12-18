@@ -356,6 +356,11 @@
    "sent_at": null,
    "delivered": false
   },
+  "BNBUSDT|1h|structure_ll|2026-12-18T06:00:00Z": {
+   "event_ts": "2026-12-18T06:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
   "BNBUSDT|4h|ma60_turn|2026-11-30T12:00:00Z": {
    "event_ts": "2026-11-30T12:00:00Z",
    "sent_at": "2026-11-30T23:17:44Z",
