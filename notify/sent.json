@@ -366,11 +366,6 @@
    "sent_at": "2026-12-15T15:46:47Z",
    "delivered": true
   },
-  "BNBUSDT|4h|stoch_db|2026-11-18T00:00:00Z": {
-   "event_ts": "2026-11-18T00:00:00Z",
-   "sent_at": "2026-11-18T10:00:28Z",
-   "delivered": true
-  },
   "BNBUSDT|4h|stoch_db|2026-11-23T00:00:00Z": {
    "event_ts": "2026-11-23T00:00:00Z",
    "sent_at": "2026-11-23T13:01:29Z",
@@ -496,6 +491,11 @@
    "sent_at": "2026-12-11T01:41:22Z",
    "delivered": true
   },
+  "BTCUSDT|1h|ma60_down|2026-12-17T23:00:00Z": {
+   "event_ts": "2026-12-17T23:00:00Z",
+   "sent_at": "2026-12-18T01:22:30Z",
+   "delivered": true
+  },
   "BTCUSDT|1h|ma60_turn|2026-11-18T05:00:00Z": {
    "event_ts": "2026-11-18T05:00:00Z",
    "sent_at": "2026-11-18T10:00:28Z",
@@ -519,11 +519,6 @@
   "BTCUSDT|1h|ma60_turn|2026-12-17T10:00:00Z": {
    "event_ts": "2026-12-17T10:00:00Z",
    "sent_at": "2026-12-17T12:49:39Z",
-   "delivered": true
-  },
-  "BTCUSDT|1h|stoch_db|2026-11-18T01:00:00Z": {
-   "event_ts": "2026-11-18T01:00:00Z",
-   "sent_at": "2026-11-18T10:00:28Z",
    "delivered": true
   },
   "BTCUSDT|1h|stoch_db|2026-11-19T11:00:00Z": {
@@ -916,11 +911,6 @@
    "sent_at": "2026-12-14T21:43:37Z",
    "delivered": true
   },
-  "ETHUSDT|1h|ma60_turn|2026-11-17T23:00:00Z": {
-   "event_ts": "2026-11-17T23:00:00Z",
-   "sent_at": "2026-11-18T01:53:12Z",
-   "delivered": true
-  },
   "ETHUSDT|1h|ma60_turn|2026-11-30T02:00:00Z": {
    "event_ts": "2026-11-30T02:00:00Z",
    "sent_at": "2026-11-30T09:55:50Z",
@@ -959,11 +949,6 @@
   "ETHUSDT|1h|ma60_turn|2026-12-17T10:00:00Z": {
    "event_ts": "2026-12-17T10:00:00Z",
    "sent_at": "2026-12-17T12:49:39Z",
-   "delivered": true
-  },
-  "ETHUSDT|1h|stoch_db|2026-11-17T23:00:00Z": {
-   "event_ts": "2026-11-17T23:00:00Z",
-   "sent_at": "2026-11-18T01:53:12Z",
    "delivered": true
   },
   "ETHUSDT|1h|stoch_db|2026-11-19T08:00:00Z": {
@@ -6302,6 +6287,20 @@
     "pattern_low": 1304.55,
     "already_up": false,
     "recorded_at": "2026-12-17T12:49:39Z"
+   },
+   {
+    "symbol": "BTCUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-17T19:00:00Z",
+    "divergence": true,
+    "result": "turned",
+    "bars_to_turn": 4,
+    "turn_ts": "2026-12-17T23:00:00Z",
+    "turn_price": 44843.37,
+    "direction": "down",
+    "pattern_high": 46493.32,
+    "already_down": false,
+    "recorded_at": "2026-12-18T01:22:30Z"
    }
   ]
  }
