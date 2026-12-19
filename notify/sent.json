@@ -371,6 +371,11 @@
    "sent_at": "2026-12-15T15:46:47Z",
    "delivered": true
   },
+  "BNBUSDT|4h|ma60_turn|2026-12-19T00:00:00Z": {
+   "event_ts": "2026-12-19T00:00:00Z",
+   "sent_at": "2026-12-19T06:52:46Z",
+   "delivered": true
+  },
   "BNBUSDT|4h|stoch_db|2026-11-23T00:00:00Z": {
    "event_ts": "2026-11-23T00:00:00Z",
    "sent_at": "2026-11-23T13:01:29Z",
@@ -6333,6 +6338,32 @@
     "pattern_low": 1309.71,
     "already_up": true,
     "recorded_at": "2026-12-18T18:26:53Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "4h",
+    "confirm_ts": "2026-12-18T16:00:00Z",
+    "divergence": true,
+    "result": "turned",
+    "bars_to_turn": 2,
+    "turn_ts": "2026-12-19T00:00:00Z",
+    "turn_price": 451.9,
+    "pattern_low": 417.38,
+    "already_up": false,
+    "recorded_at": "2026-12-19T06:52:46Z"
+   },
+   {
+    "symbol": "ETHUSDT",
+    "tf": "6h",
+    "confirm_ts": "2026-12-18T06:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 3,
+    "turn_ts": "2026-12-19T00:00:00Z",
+    "turn_price": 1567.18,
+    "pattern_low": 1304.55,
+    "already_up": false,
+    "recorded_at": "2026-12-19T06:52:46Z"
    }
   ]
  }
