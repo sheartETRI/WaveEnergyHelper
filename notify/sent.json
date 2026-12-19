@@ -46,11 +46,6 @@
    "sent_at": "2026-12-18T07:05:56Z",
    "delivered": true
   },
-  "BNBUSDT|1h|ma60_turn|2026-11-19T11:00:00Z": {
-   "event_ts": "2026-11-19T11:00:00Z",
-   "sent_at": "2026-11-19T17:16:23Z",
-   "delivered": true
-  },
   "BNBUSDT|1h|ma60_turn|2026-11-28T22:00:00Z": {
    "event_ts": "2026-11-28T22:00:00Z",
    "sent_at": "2026-11-29T02:34:48Z",
@@ -84,11 +79,6 @@
   "BNBUSDT|1h|ma60_turn|2026-12-17T10:00:00Z": {
    "event_ts": "2026-12-17T10:00:00Z",
    "sent_at": "2026-12-17T12:49:39Z",
-   "delivered": true
-  },
-  "BNBUSDT|1h|stoch_db|2026-11-19T10:00:00Z": {
-   "event_ts": "2026-11-19T10:00:00Z",
-   "sent_at": "2026-11-19T17:16:23Z",
    "delivered": true
   },
   "BNBUSDT|1h|stoch_db|2026-11-21T06:00:00Z": {
@@ -184,6 +174,11 @@
   "BNBUSDT|1h|stoch_db|2026-12-17T06:00:00Z": {
    "event_ts": "2026-12-17T06:00:00Z",
    "sent_at": "2026-12-17T12:49:39Z",
+   "delivered": true
+  },
+  "BNBUSDT|1h|stoch_db|2026-12-19T09:00:00Z": {
+   "event_ts": "2026-12-19T09:00:00Z",
+   "sent_at": "2026-12-19T13:04:50Z",
    "delivered": true
   },
   "BNBUSDT|1h|structure_ll|2026-11-19T21:00:00Z": {
@@ -526,11 +521,6 @@
    "sent_at": "2026-12-17T12:49:39Z",
    "delivered": true
   },
-  "BTCUSDT|1h|stoch_db|2026-11-19T11:00:00Z": {
-   "event_ts": "2026-11-19T11:00:00Z",
-   "sent_at": "2026-11-19T17:16:23Z",
-   "delivered": true
-  },
   "BTCUSDT|1h|stoch_db|2026-11-20T14:00:00Z": {
    "event_ts": "2026-11-20T14:00:00Z",
    "sent_at": "2026-11-20T21:00:07Z",
@@ -634,6 +624,11 @@
   "BTCUSDT|1h|stoch_db|2026-12-17T03:00:00Z": {
    "event_ts": "2026-12-17T03:00:00Z",
    "sent_at": "2026-12-17T06:01:22Z",
+   "delivered": true
+  },
+  "BTCUSDT|1h|stoch_db|2026-12-19T09:00:00Z": {
+   "event_ts": "2026-12-19T09:00:00Z",
+   "sent_at": "2026-12-19T13:04:50Z",
    "delivered": true
   },
   "BTCUSDT|1h|structure_ll|2026-11-19T21:00:00Z": {
@@ -959,11 +954,6 @@
   "ETHUSDT|1h|ma60_turn|2026-12-17T10:00:00Z": {
    "event_ts": "2026-12-17T10:00:00Z",
    "sent_at": "2026-12-17T12:49:39Z",
-   "delivered": true
-  },
-  "ETHUSDT|1h|stoch_db|2026-11-19T08:00:00Z": {
-   "event_ts": "2026-11-19T08:00:00Z",
-   "sent_at": "2026-11-19T17:16:23Z",
    "delivered": true
   },
   "ETHUSDT|1h|stoch_db|2026-11-24T17:00:00Z": {
@@ -6364,6 +6354,20 @@
     "pattern_low": 1304.55,
     "already_up": false,
     "recorded_at": "2026-12-19T06:52:46Z"
+   },
+   {
+    "symbol": "ETHUSDT",
+    "tf": "6h",
+    "confirm_ts": "2026-12-16T06:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 12,
+    "turn_ts": "2026-12-19T06:00:00Z",
+    "turn_price": 1563.39,
+    "direction": "down",
+    "pattern_high": 1755.22,
+    "already_down": true,
+    "recorded_at": "2026-12-19T13:04:50Z"
    }
   ]
  }
