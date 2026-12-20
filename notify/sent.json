@@ -186,11 +186,6 @@
    "sent_at": "2026-12-19T13:04:50Z",
    "delivered": true
   },
-  "BNBUSDT|1h|structure_ll|2026-11-20T19:00:00Z": {
-   "event_ts": "2026-11-20T19:00:00Z",
-   "sent_at": null,
-   "delivered": false
-  },
   "BNBUSDT|1h|structure_ll|2026-11-21T06:00:00Z": {
    "event_ts": "2026-11-21T06:00:00Z",
    "sent_at": null,
@@ -636,11 +631,6 @@
    "sent_at": "2026-12-19T13:04:50Z",
    "delivered": true
   },
-  "BTCUSDT|1h|structure_ll|2026-11-20T19:00:00Z": {
-   "event_ts": "2026-11-20T19:00:00Z",
-   "sent_at": null,
-   "delivered": false
-  },
   "BTCUSDT|1h|structure_ll|2026-11-21T06:00:00Z": {
    "event_ts": "2026-11-21T06:00:00Z",
    "sent_at": null,
@@ -1060,11 +1050,6 @@
    "event_ts": "2026-12-20T12:00:00Z",
    "sent_at": "2026-12-20T14:37:43Z",
    "delivered": true
-  },
-  "ETHUSDT|1h|structure_ll|2026-11-20T19:00:00Z": {
-   "event_ts": "2026-11-20T19:00:00Z",
-   "sent_at": null,
-   "delivered": false
   },
   "ETHUSDT|1h|structure_ll|2026-11-21T04:00:00Z": {
    "event_ts": "2026-11-21T04:00:00Z",
