@@ -806,11 +806,6 @@
    "sent_at": "2026-12-02T10:40:56Z",
    "delivered": true
   },
-  "BTCUSDT|4h|stoch_db|2026-11-22T12:00:00Z": {
-   "event_ts": "2026-11-22T12:00:00Z",
-   "sent_at": "2026-11-22T17:45:04Z",
-   "delivered": true
-  },
   "BTCUSDT|4h|stoch_db|2026-12-01T00:00:00Z": {
    "event_ts": "2026-12-01T00:00:00Z",
    "sent_at": "2026-12-01T11:54:58Z",
@@ -6516,6 +6511,19 @@
     "pattern_low": 42666.67,
     "already_up": false,
     "recorded_at": "2026-12-22T04:06:30Z"
+   },
+   {
+    "symbol": "BTCUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-21T20:00:00Z",
+    "divergence": true,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "pattern_low": 44673.05,
+    "already_up": false,
+    "recorded_at": "2026-12-22T18:11:49Z"
    }
   ]
  }
