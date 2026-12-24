@@ -21,11 +21,6 @@
    "sent_at": null,
    "delivered": false
   },
-  "BNBUSDT|1h|ma60_down|2026-11-24T09:00:00Z": {
-   "event_ts": "2026-11-24T09:00:00Z",
-   "sent_at": "2026-11-24T10:27:58Z",
-   "delivered": true
-  },
   "BNBUSDT|1h|ma60_down|2026-11-28T07:00:00Z": {
    "event_ts": "2026-11-28T07:00:00Z",
    "sent_at": "2026-11-28T13:41:13Z",
@@ -201,10 +196,10 @@
    "sent_at": "2026-12-22T11:24:39Z",
    "delivered": true
   },
-  "BNBUSDT|1h|structure_ll|2026-11-24T03:00:00Z": {
-   "event_ts": "2026-11-24T03:00:00Z",
-   "sent_at": null,
-   "delivered": false
+  "BNBUSDT|1h|stoch_db|2026-12-24T04:00:00Z": {
+   "event_ts": "2026-12-24T04:00:00Z",
+   "sent_at": "2026-12-24T09:28:42Z",
+   "delivered": true
   },
   "BNBUSDT|1h|structure_ll|2026-11-25T03:00:00Z": {
    "event_ts": "2026-11-25T03:00:00Z",
@@ -436,10 +431,10 @@
    "sent_at": "2026-12-18T22:21:52Z",
    "delivered": true
   },
-  "BNBUSDT|4h|structure_ll|2026-11-24T08:00:00Z": {
-   "event_ts": "2026-11-24T08:00:00Z",
-   "sent_at": null,
-   "delivered": false
+  "BNBUSDT|4h|stoch_db|2026-12-23T20:00:00Z": {
+   "event_ts": "2026-12-23T20:00:00Z",
+   "sent_at": "2026-12-24T09:28:42Z",
+   "delivered": true
   },
   "BNBUSDT|4h|structure_ll|2026-11-25T12:00:00Z": {
    "event_ts": "2026-11-25T12:00:00Z",
@@ -636,10 +631,10 @@
    "sent_at": "2026-12-21T23:30:34Z",
    "delivered": true
   },
-  "BTCUSDT|1h|structure_ll|2026-11-24T03:00:00Z": {
-   "event_ts": "2026-11-24T03:00:00Z",
-   "sent_at": null,
-   "delivered": false
+  "BTCUSDT|1h|stoch_db|2026-12-24T05:00:00Z": {
+   "event_ts": "2026-12-24T05:00:00Z",
+   "sent_at": "2026-12-24T09:28:42Z",
+   "delivered": true
   },
   "BTCUSDT|1h|structure_ll|2026-11-24T17:00:00Z": {
    "event_ts": "2026-11-24T17:00:00Z",
@@ -1066,10 +1061,10 @@
    "sent_at": "2026-12-22T23:14:26Z",
    "delivered": true
   },
-  "ETHUSDT|1h|structure_ll|2026-11-24T03:00:00Z": {
-   "event_ts": "2026-11-24T03:00:00Z",
-   "sent_at": null,
-   "delivered": false
+  "ETHUSDT|1h|stoch_db|2026-12-24T03:00:00Z": {
+   "event_ts": "2026-12-24T03:00:00Z",
+   "sent_at": "2026-12-24T09:28:42Z",
+   "delivered": true
   },
   "ETHUSDT|1h|structure_ll|2026-11-25T03:00:00Z": {
    "event_ts": "2026-11-25T03:00:00Z",
