@@ -96,6 +96,11 @@
    "sent_at": "2026-12-22T23:14:26Z",
    "delivered": true
   },
+  "BNBUSDT|1h|ma60_turn|2026-12-27T05:00:00Z": {
+   "event_ts": "2026-12-27T05:00:00Z",
+   "sent_at": "2026-12-27T08:37:51Z",
+   "delivered": true
+  },
   "BNBUSDT|1h|stoch_db|2026-11-28T22:00:00Z": {
    "event_ts": "2026-11-28T22:00:00Z",
    "sent_at": "2026-11-29T02:34:48Z",
@@ -189,6 +194,11 @@
   "BNBUSDT|1h|stoch_db|2026-12-24T04:00:00Z": {
    "event_ts": "2026-12-24T04:00:00Z",
    "sent_at": "2026-12-24T09:28:42Z",
+   "delivered": true
+  },
+  "BNBUSDT|1h|stoch_db|2026-12-27T03:00:00Z": {
+   "event_ts": "2026-12-27T03:00:00Z",
+   "sent_at": "2026-12-27T08:37:51Z",
    "delivered": true
   },
   "BNBUSDT|1h|structure_ll|2026-11-27T15:00:00Z": {
@@ -358,6 +368,11 @@
   },
   "BNBUSDT|1h|structure_ll|2026-12-26T04:00:00Z": {
    "event_ts": "2026-12-26T04:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
+  "BNBUSDT|1h|structure_ll|2026-12-26T22:00:00Z": {
+   "event_ts": "2026-12-26T22:00:00Z",
    "sent_at": null,
    "delivered": false
   },
@@ -6612,6 +6627,19 @@
     "pattern_high": 1625.73,
     "already_down": false,
     "recorded_at": "2026-12-26T22:41:44Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-27T03:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 2,
+    "turn_ts": "2026-12-27T05:00:00Z",
+    "turn_price": 468.0,
+    "pattern_low": 458.6,
+    "already_up": true,
+    "recorded_at": "2026-12-27T08:37:51Z"
    }
   ]
  }
