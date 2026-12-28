@@ -56,6 +56,11 @@
    "sent_at": "2026-12-23T10:45:42Z",
    "delivered": true
   },
+  "BNBUSDT|1h|ma60_down|2026-12-27T20:00:00Z": {
+   "event_ts": "2026-12-27T20:00:00Z",
+   "sent_at": "2026-12-28T00:01:21Z",
+   "delivered": true
+  },
   "BNBUSDT|1h|ma60_turn|2026-11-28T22:00:00Z": {
    "event_ts": "2026-11-28T22:00:00Z",
    "sent_at": "2026-11-29T02:34:48Z",
@@ -6628,6 +6633,20 @@
     "pattern_low": 445.0,
     "already_up": true,
     "recorded_at": "2026-12-27T15:42:59Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-27T13:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 7,
+    "turn_ts": "2026-12-27T20:00:00Z",
+    "turn_price": 468.4,
+    "direction": "down",
+    "pattern_high": 472.0,
+    "already_down": false,
+    "recorded_at": "2026-12-28T00:01:21Z"
    }
   ]
  }
