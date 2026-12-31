@@ -171,11 +171,6 @@
    "sent_at": "2026-12-31T11:29:42Z",
    "delivered": true
   },
-  "BNBUSDT|1h|structure_ll|2026-12-01T14:00:00Z": {
-   "event_ts": "2026-12-01T14:00:00Z",
-   "sent_at": null,
-   "delivered": false
-  },
   "BNBUSDT|1h|structure_ll|2026-12-02T10:00:00Z": {
    "event_ts": "2026-12-02T10:00:00Z",
    "sent_at": null,
@@ -449,6 +444,11 @@
   "BTCUSDT|1h|ma60_down|2026-12-17T23:00:00Z": {
    "event_ts": "2026-12-17T23:00:00Z",
    "sent_at": "2026-12-18T01:22:30Z",
+   "delivered": true
+  },
+  "BTCUSDT|1h|ma60_down|2026-12-31T16:00:00Z": {
+   "event_ts": "2026-12-31T16:00:00Z",
+   "sent_at": "2026-12-31T18:57:41Z",
    "delivered": true
   },
   "BTCUSDT|1h|ma60_turn|2026-12-02T19:00:00Z": {
@@ -6709,6 +6709,48 @@
     "pattern_low": 1524.3,
     "already_up": true,
     "recorded_at": "2026-12-31T11:29:42Z"
+   },
+   {
+    "symbol": "BNBUSDT",
+    "tf": "4h",
+    "confirm_ts": "2026-12-28T00:00:00Z",
+    "divergence": true,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 473.0,
+    "already_down": false,
+    "recorded_at": "2026-12-31T18:57:41Z"
+   },
+   {
+    "symbol": "BTCUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-31T14:00:00Z",
+    "divergence": false,
+    "result": "turned",
+    "bars_to_turn": 2,
+    "turn_ts": "2026-12-31T16:00:00Z",
+    "turn_price": 49166.69,
+    "direction": "down",
+    "pattern_high": 51362.29,
+    "already_down": false,
+    "recorded_at": "2026-12-31T18:57:41Z"
+   },
+   {
+    "symbol": "BTCUSDT",
+    "tf": "4h",
+    "confirm_ts": "2026-12-27T20:00:00Z",
+    "divergence": true,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 50419.29,
+    "already_down": false,
+    "recorded_at": "2026-12-31T18:57:41Z"
    }
   ]
  }
