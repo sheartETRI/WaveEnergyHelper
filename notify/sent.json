@@ -366,11 +366,6 @@
    "sent_at": "2026-12-19T06:52:46Z",
    "delivered": true
   },
-  "BNBUSDT|4h|stoch_db|2026-12-01T00:00:00Z": {
-   "event_ts": "2026-12-01T00:00:00Z",
-   "sent_at": "2026-12-01T11:54:58Z",
-   "delivered": true
-  },
   "BNBUSDT|4h|stoch_db|2026-12-06T00:00:00Z": {
    "event_ts": "2026-12-06T00:00:00Z",
    "sent_at": "2026-12-06T10:56:44Z",
@@ -714,11 +709,6 @@
   "BTCUSDT|4h|ma60_turn|2026-12-02T00:00:00Z": {
    "event_ts": "2026-12-02T00:00:00Z",
    "sent_at": "2026-12-02T10:40:56Z",
-   "delivered": true
-  },
-  "BTCUSDT|4h|stoch_db|2026-12-01T00:00:00Z": {
-   "event_ts": "2026-12-01T00:00:00Z",
-   "sent_at": "2026-12-01T11:54:58Z",
    "delivered": true
   },
   "BTCUSDT|4h|stoch_db|2026-12-06T08:00:00Z": {
