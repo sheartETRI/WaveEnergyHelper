@@ -361,6 +361,11 @@
    "sent_at": null,
    "delivered": false
   },
+  "BNBUSDT|1h|structure_ll|2027-01-01T14:00:00Z": {
+   "event_ts": "2027-01-01T14:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
   "BNBUSDT|4h|ma60_turn|2026-12-03T00:00:00Z": {
    "event_ts": "2026-12-03T00:00:00Z",
    "sent_at": "2026-12-03T12:57:00Z",
@@ -461,11 +466,6 @@
    "sent_at": "2026-12-31T18:57:41Z",
    "delivered": true
   },
-  "BTCUSDT|1h|ma60_turn|2026-12-02T19:00:00Z": {
-   "event_ts": "2026-12-02T19:00:00Z",
-   "sent_at": "2026-12-03T12:57:00Z",
-   "delivered": true
-  },
   "BTCUSDT|1h|ma60_turn|2026-12-03T01:00:00Z": {
    "event_ts": "2026-12-03T01:00:00Z",
    "sent_at": "2026-12-03T12:57:00Z",
@@ -479,11 +479,6 @@
   "BTCUSDT|1h|ma60_turn|2026-12-30T14:00:00Z": {
    "event_ts": "2026-12-30T14:00:00Z",
    "sent_at": "2026-12-30T17:34:28Z",
-   "delivered": true
-  },
-  "BTCUSDT|1h|stoch_db|2026-12-02T20:00:00Z": {
-   "event_ts": "2026-12-02T20:00:00Z",
-   "sent_at": "2026-12-03T12:57:00Z",
    "delivered": true
   },
   "BTCUSDT|1h|stoch_db|2026-12-03T20:00:00Z": {
@@ -706,6 +701,11 @@
    "sent_at": null,
    "delivered": false
   },
+  "BTCUSDT|1h|structure_ll|2027-01-01T14:00:00Z": {
+   "event_ts": "2027-01-01T14:00:00Z",
+   "sent_at": null,
+   "delivered": false
+  },
   "BTCUSDT|4h|stoch_db|2026-12-06T08:00:00Z": {
    "event_ts": "2026-12-06T08:00:00Z",
    "sent_at": "2026-12-06T19:10:15Z",
@@ -809,11 +809,6 @@
   "ETHUSDT|1h|ma60_turn|2026-12-22T21:00:00Z": {
    "event_ts": "2026-12-22T21:00:00Z",
    "sent_at": "2026-12-22T23:14:26Z",
-   "delivered": true
-  },
-  "ETHUSDT|1h|stoch_db|2026-12-02T19:00:00Z": {
-   "event_ts": "2026-12-02T19:00:00Z",
-   "sent_at": "2026-12-03T12:57:00Z",
    "delivered": true
   },
   "ETHUSDT|1h|stoch_db|2026-12-03T18:00:00Z": {
@@ -6768,6 +6763,20 @@
     "pattern_high": 478.8,
     "already_down": true,
     "recorded_at": "2027-01-01T00:15:09Z"
+   },
+   {
+    "symbol": "ETHUSDT",
+    "tf": "1h",
+    "confirm_ts": "2026-12-31T19:00:00Z",
+    "divergence": false,
+    "result": "expired",
+    "bars_to_turn": null,
+    "turn_ts": null,
+    "turn_price": null,
+    "direction": "down",
+    "pattern_high": 1659.9,
+    "already_down": false,
+    "recorded_at": "2027-01-01T21:50:55Z"
    }
   ]
  }
